@@ -1,0 +1,16 @@
+{
+  "name": "beginner-ai-automation",
+  "version": "1.0.0",
+  "description": "A small beginner-friendly AI automation web app.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "beginner"
+  ],
+  "author": "",
+  "license": "MIT"
+}

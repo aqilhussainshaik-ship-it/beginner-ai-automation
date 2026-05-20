@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beginner AI Automation</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-labelledby="app-title">
+        <div class="intro">
+          <p class="eyebrow">AI automation starter</p>
+          <h1 id="app-title">Turn rough text into useful work.</h1>
+          <p class="lede">
+            Paste a note, pick an action, and let the automation produce a cleaner result.
+          </p>
+        </div>
+
+        <form id="automation-form" class="automation-panel">
+          <label class="field-label" for="input-text">Your text</label>
+          <textarea
+            id="input-text"
+            name="text"
+            rows="10"
+            placeholder="Example: i need to tell my customer the delivery is delayed but we are fixing it today"
+          ></textarea>
+
+          <div class="actions" aria-label="Automation actions">
+            <button class="action-button is-active" type="button" data-action="rewrite">
+              Rewrite
+            </button>
+            <button class="action-button" type="button" data-action="summarize">
+              Summarize
+            </button>
+            <button class="action-button" type="button" data-action="email">
+              Email
+            </button>
+            <button class="action-button" type="button" data-action="checklist">
+              Checklist
+            </button>
+          </div>
+
+          <button id="run-button" class="run-button" type="submit">Run automation</button>
+        </form>
+      </section>
+
+      <section class="result-panel" aria-live="polite">
+        <div class="result-header">
+          <div>
+            <p class="eyebrow">Output</p>
+            <h2>Result</h2>
+          </div>
+          <button id="copy-button" class="copy-button" type="button">Copy</button>
+        </div>
+        <pre id="result-output">Your automated result will appear here.</pre>
+        <p id="status-message" class="status-message"></p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
