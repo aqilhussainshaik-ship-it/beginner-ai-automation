@@ -18,10 +18,7 @@ http://localhost:3000
 
 Set your OpenAI API key before starting the server:
 
-```powershell
-$env:OPENAI_API_KEY="your_api_key_here"
-npm start
-```
+OPENAI_API_KEY = your real API key
 
 Optional: choose a different model.
 
